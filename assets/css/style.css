@@ -302,6 +302,55 @@ button { font-family: var(--font-body); cursor: pointer; border: none; backgroun
 .quick-options-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
 .quick-option-card { padding: 30px; border-radius: 15px; }
 
+/* Responsive Utility Classes Added */
+.mb-10 { margin-bottom: 10px; }
+.mb-15 { margin-bottom: 15px; }
+.mb-20 { margin-bottom: 20px; }
+.mb-30 { margin-bottom: 30px; }
+.mb-40 { margin-bottom: 40px; }
+.mb-50 { margin-bottom: 50px; }
+.mb-60 { margin-bottom: 60px; }
+.mb-80 { margin-bottom: 80px; }
+.mt-10 { margin-top: 10px; }
+.mt-30 { margin-top: 30px; }
+.mt-50 { margin-top: 50px; }
+.mt-80 { margin-top: 80px; }
+.mt-100 { margin-top: 100px; }
+
+.section-main-title { font-size: 2.2rem; color: var(--text-main); font-weight: 800; }
+.section-main-title.lg { font-size: 2.5rem; }
+.section-main-title.md { font-size: 1.8rem; }
+.section-subtitle { color: var(--text-muted); font-size: 1.2rem; }
+.section-subtitle-small { color: var(--text-muted); font-size: 1.1rem; }
+.section-description { color: var(--text-muted); font-size: 1rem; max-width: 800px; margin: 15px auto; }
+
+.btn-large { padding: 15px 40px; font-size: 1.1rem; border-radius: 10px; }
+.btn-white { background: white; color: var(--primary); }
+.btn-outline-white { border-color: white; color: white; background: transparent; }
+.btn-outline-white:hover { background: white; color: var(--primary); }
+.btn-whatsapp { background: #25D366; border-color: #25D366; color: white; padding: 10px 20px; border-radius: 8px; font-size: 0.9rem; }
+.btn-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3); }
+.whatsapp-icon { font-size: 18px; }
+
+.cta-banner { background: var(--gradient-primary); border-radius: 20px; padding: 40px; text-align: center; color: white; }
+.cta-banner-title { font-size: 2.2rem; font-weight: 800; }
+.cta-banner-subtitle { font-size: 1.1rem; opacity: 0.9; }
+.cta-banner-actions { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
+
+.process-line { position: absolute; top: 25px; left: 10%; right: 10%; height: 2px; background: rgba(0,0,0,0.1); z-index: 1; }
+.process-steps { display: flex; justify-content: space-between; position: relative; max-width: 800px; margin: 0 auto; }
+.step-item { position: relative; z-index: 2; width: 30%; }
+.step-circle { width: 50px; height: 50px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; font-weight: bold; margin: 0 auto 15px; }
+.step-desc { font-size: 0.9rem; color: var(--text-muted); }
+
+.booking-info-text { color: var(--text-muted); line-height: 1.6; }
+.booking-perks { list-style: none; display: flex; flex-direction: column; gap: 15px; }
+
+.contact-box-title { color: var(--text-main); font-size: 0.95rem; font-weight: 700; }
+.contact-box-phone { display: flex; align-items: center; gap: 10px; }
+.phone-icon { font-size: 20px; color: var(--text-main); }
+.phone-number { font-size: 1rem; font-weight: 500; color: var(--text-main); }
+
 @media (max-width: 992px) { 
   .gallery-grid { grid-template-columns: repeat(3, 1fr); max-width: 800px; } 
   .booking-layout { grid-template-columns: 1fr; }
@@ -311,6 +360,23 @@ button { font-family: var(--font-body); cursor: pointer; border: none; backgroun
   .reviews-grid { grid-template-columns: repeat(2, 1fr) !important; }
 }
 @media (max-width: 768px) { 
+  .hero-title { font-size: 2.5rem; }
+  .hero-subtitle { font-size: 1.1rem; }
+  .hero-actions { flex-direction: column; width: 100%; gap: 15px; }
+  .hero-actions .btn { width: 100%; }
+  .hero-content { margin-top: 40px; }
+  
+  .section-padding { padding: 50px 0; }
+  .section-main-title.lg { font-size: 2rem; }
+  .section-main-title { font-size: 1.8rem; }
+  .section-main-title.md { font-size: 1.5rem; }
+  
+  .about-banner { padding: 30px 15px; }
+  .about-banner-title { font-size: 1.8rem; }
+  
+  .cta-banner { padding: 30px 20px; }
+  .cta-banner-title { font-size: 1.8rem; }
+
   .gallery-grid { grid-template-columns: repeat(2, 1fr); } 
   .booking-form .form-row { grid-template-columns: 1fr; }
   .quick-options-grid { grid-template-columns: 1fr; }
